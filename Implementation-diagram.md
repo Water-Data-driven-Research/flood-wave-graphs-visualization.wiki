@@ -18,6 +18,6 @@ The `TimeSeriesDataDownloader` downloads the statistics that are to be visualize
 
 Afterwards, the `TimeSeriesDataLoader` loads this downloaded data.
 
-Then, the `TimeSeriesDataHandler` preprocesses this data, and saves it into a `TimeSeriesDataInterface` class. Its only member variable is `self.statistic`, which is the statistic (e.g. flood wave count, propagation time) to be visualized
+Then, the `TimeSeriesDataHandler` preprocesses this data, and saves it into a `TimeSeriesDataInterface` class. Its only member variable is `self.statistic`, which is the statistic (e.g. flood wave count, propagation time) to be visualized.
 
 ## Plot creation
