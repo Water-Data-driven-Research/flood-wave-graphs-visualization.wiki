@@ -1,4 +1,4 @@
-![implementation_diagram](https://app.diagrams.net/#G1SZW0fGmvKy0w8L69c2jPD8Cs3S25A6II#%7B%22pageId%22%3A%224KPaqgwMvBzjioL7OBmM%22%7D)
+![implementation_diagram](https://drive.google.com/file/d/1SZW0fGmvKy0w8L69c2jPD8Cs3S25A6II/view?usp=sharing)
 
 # Description of classes
 
