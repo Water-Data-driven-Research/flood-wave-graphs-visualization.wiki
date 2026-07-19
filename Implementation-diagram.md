@@ -1,5 +1,3 @@
-![implementation_diagram](https://drive.google.com/file/d/1SZW0fGmvKy0w8L69c2jPD8Cs3S25A6II/view?usp=sharing)
-
 # Description of classes
 
 ## Data preparation
