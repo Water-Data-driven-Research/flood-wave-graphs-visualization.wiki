@@ -1,5 +1,4 @@
-![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/8f2b5645-8730-422a-897e-a8e24f0394c8)
-
+![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/0057e612-f41e-4996-a27d-015b60a28ab8)
 
 # Description of classes
 
@@ -18,4 +17,4 @@ The `TimeSeriesDataHandler` preprocesses the received yearly and quarterly data,
 
 `TimeSeriesDataPlotter` plots the received statistics, then uses a method from the `GraphSaver` static class to save it as a PDF file.
 
-`TableDataCreator` prints a pandas DataFrame containing information about station pairs over a period of time (total number of flood waves between them, their average propagation time and their average velocity), and saves it as a pickle file.
+`DataTableCreator` creates and prints a pandas DataFrame containing information about station pairs over a period of time (total number of flood waves between them, their average propagation time and their average velocity), and saves it as a pickle file.
