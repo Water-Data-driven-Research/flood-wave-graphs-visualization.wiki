@@ -17,4 +17,4 @@ The `TimeSeriesDataHandler` preprocesses the received yearly and quarterly data,
 
 `TimeSeriesDataPlotter` plots the received statistics, then uses a method from the `GraphSaver` static class to save it as a PDF file.
 
-`TableDataCreator` prints a pandas DataFrame containing information about station pairs over a period of time (total number of flood waves between them, their average propagation time and their average velocity).
+`TableDataCreator` prints a pandas DataFrame containing information about station pairs over a period of time (total number of flood waves between them, their average propagation time and their average velocity), and saves it as a pickle file.
