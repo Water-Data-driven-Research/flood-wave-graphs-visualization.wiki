@@ -1,4 +1,5 @@
-![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/d4828f17-9560-44c0-9225-700970f48334)
+![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/8f2b5645-8730-422a-897e-a8e24f0394c8)
+
 
 # Description of classes
 
