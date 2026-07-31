@@ -4,12 +4,12 @@
 
 ## Data preparation
 
-The `GraphDataHandler` preprocesses the received data (a flood wave graph or a flood map), and saves it into a `GraphDataInterface` data class. Its member variables are:
+The `GraphDataHandler` preprocesses the received data (a flood wave graph or a flood map), and saves it into a `GraphDataInterface` data class. The member variables of `GraphDataInterface` are the following:
 * `min_date`: a datetime, the earliest date that the graph is visualized on
 * `stations`: the list of stations on the graph being mapped
 * `pos`: a dictionary that maps the graph nodes to their eventual positions on the grid
 
-The `TimeSeriesDataHandler` preprocesses the received yearly and quarterly data, and saves it into a `TimeSeriesDataInterface` data class. Its only member variable is `statistics`, a pandas DataFrame which includes the time series as well as the statistics (e.g. flood wave count, propagation time) to be visualized.
+The `TimeSeriesDataHandler` preprocesses the received yearly and quarterly data, and saves it into a `TimeSeriesDataInterface` data class. The only member variable of `TimeSeriesDataInterface` is `statistics`, a pandas DataFrame which includes the time series as well as the statistics (e.g. flood wave count, propagation time) to be visualized.
 
 ## Plot creation
 
