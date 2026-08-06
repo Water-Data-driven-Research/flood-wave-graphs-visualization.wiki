@@ -1,4 +1,4 @@
-![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/7578e18d-2525-463f-b3dd-82655ad96529)
+![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/b43414a4-db9b-4bb3-8383-86b5b6b435ae)
 
 # Description of classes
 
@@ -9,7 +9,7 @@ The `GraphDataHandler` preprocesses the received data (a flood wave graph or a f
 * `stations`: the list of stations on the graph being mapped
 * `pos`: a dictionary that maps the graph nodes to their eventual positions on the grid
 
-The `TimeSeriesDataHandler` preprocesses the received yearly and quarterly data, and saves it into a `TimeSeriesDataInterface` data class. The only member variable of `TimeSeriesDataInterface` is `statistics`, a pandas DataFrame which includes the time series as well as the statistics (e.g. flood wave count, propagation time) to be visualized.
+The `TimeSeriesDataHandler` preprocesses the received yearly or quarterly data (filters it according to a given year range), and saves it into a `TimeSeriesDataInterface` data class. The only member variable of `TimeSeriesDataInterface` is `statistics`, a dictionary which maps the station pairs to the data frames that contain statistics about them (flood wave count, flood wave propagation time, high water level flood wave count, high water level flood wave propagation time or slope error ratio).
 
 ## Plot creation
 
