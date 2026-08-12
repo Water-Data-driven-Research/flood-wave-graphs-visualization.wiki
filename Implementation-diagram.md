@@ -1,10 +1,10 @@
-![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/06ac346a-f51b-4bfb-a2e1-445a675a6cd8)
+![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/94fd2ef9-4308-46f5-b5ff-24db546daada)
 
 # Description of classes
 
 ## Data preparation
 
-The `GraphDataHandler` preprocesses the received data (a flood wave graph or a flood map), and saves it into a `GraphDataInterface` data class. The member variables of `GraphDataInterface` are the following:
+The `GraphDataHandler` preprocesses the received data (a flood wave graph or a flood map), and saves it into a `GraphInterface` data class. The member variables of `GraphInterface` are the following:
 * `graph_nodes`: a list of the nodes of the graph,
 * `graph_edges`: a list of the edges of the graph,
 * `min_date`: a datetime, the earliest date that the graph is visualized on,
@@ -14,18 +14,18 @@ The `TimeSeriesDataHandler` preprocesses the received yearly or quarterly data (
 
 ## Plot data preparation
 
-The `NodeDataCalculator` calculates the data required to plot the nodes of the graph and the data needed to create their hover text. It then saves these into a `NodeDataInterface`, to be used in calculating axis data, calculating edge data, and the plotting process itself. The member variables of `NodeDataInterface` are:
+The `NodeDataCalculator` calculates the data required to plot the nodes of the graph and the data needed to create their hover text. It then saves these into a `NodeInterface`, to be used in calculating axis data, calculating edge data, and the plotting process itself. The member variables of `NodeInterface` are:
 * `x_coords`: a list of the x-coordinates of the nodes,
 * `y_coords`: a list of the y-coordinates of the nodes,
 * `text_data`: a list of data to create hover texts.
 
-The `AxisDataCalculator` calculates the data necessary to create the axes of the plot, then saves this data into an `AxisDataInterface` to be used in the plotting process. The member variables of `AxisDataInterface` are:
+The `AxisDataCalculator` calculates the data necessary to create the axes of the plot, then saves this data into an `AxisInterface` to be used in the plotting process. The member variables of `AxisInterface` are:
 * `x_ticks`: a list of the ticks on the x-axis,
 * `x_tick_labels`: a list of the labels of the ticks on the x-axis,
 * `y_ticks`: a list of the ticks on the y-axis,
 * `y_tick_labels`: a list of the labels of the ticks on the y-axis.
 
-The `EdgeDataCalculator` calculates the data necessary to plot the edges of the graph and the data needed to create miniscule (invisible) markers in the middle of the edges that simulate hover text functionality. It then saves these into an `EdgeDataInterface` to be used in the plotting process. The member variables of `EdgeDataInterface` are:
+The `EdgeDataCalculator` calculates the data necessary to plot the edges of the graph and the data needed to create miniscule (invisible) markers in the middle of the edges that simulate hover text functionality. It then saves these into an `EdgeInterface` to be used in the plotting process. The member variables of `EdgeInterface` are:
 * `directed_edges`: a list of the starting and ending positions of the directed edges on the graph (stored as dictionaries),
 * `x_coords`: a list of the x-coordinates of the markers,
 * `y_coords`: a list of the y-coordinates of the markers,
