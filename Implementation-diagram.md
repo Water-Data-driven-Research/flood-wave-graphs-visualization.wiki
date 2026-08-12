@@ -15,8 +15,8 @@ The `TimeSeriesDataHandler` preprocesses the received yearly or quarterly data (
 ## Plot data preparation
 
 The `NodeDataCalculator` calculates the data required to plot the nodes of the graph and the data needed to create their hover text. It then saves these into a `NodeInterface`, to be used in calculating axis data, calculating edge data, and the plotting process itself. The member variables of `NodeInterface` are:
-* `x_coords`: a list of the x-coordinates of the nodes,
-* `y_coords`: a list of the y-coordinates of the nodes,
+* `x_coordinates`: a list of the x-coordinates of the nodes,
+* `y_coordinates`: a list of the y-coordinates of the nodes,
 * `text_data`: a list of data to create hover texts.
 
 The `AxisDataCalculator` calculates the data necessary to create the axes of the plot, then saves this data into an `AxisInterface` to be used in the plotting process. The member variables of `AxisInterface` are:
@@ -26,9 +26,9 @@ The `AxisDataCalculator` calculates the data necessary to create the axes of the
 * `y_tick_labels`: a list of the labels of the ticks on the y-axis.
 
 The `EdgeDataCalculator` calculates the data necessary to plot the edges of the graph and the data needed to create miniscule (invisible) markers in the middle of the edges that simulate hover text functionality. It then saves these into an `EdgeInterface` to be used in the plotting process. The member variables of `EdgeInterface` are:
-* `directed_edges`: a list of the starting and ending positions of the directed edges on the graph (stored as dictionaries),
-* `x_coords`: a list of the x-coordinates of the markers,
-* `y_coords`: a list of the y-coordinates of the markers,
+* `directed_edge_data`: a list of the starting and ending positions of the directed edges on the graph (stored as dictionaries),
+* `x_coordinates`: a list of the x-coordinates of the markers,
+* `y_coordinates`: a list of the y-coordinates of the markers,
 * `text_data`: a list of data to create hover texts.
 
 ## Plot creation
