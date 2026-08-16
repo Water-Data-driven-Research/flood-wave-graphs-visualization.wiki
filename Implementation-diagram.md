@@ -18,6 +18,7 @@ The `TimeSeriesDataHandler` preprocesses the received yearly or quarterly data (
 The `NodeDataCalculator` calculates the data required to plot the nodes of the graph and the data needed to create their hover text. It then saves these into a `NodeDataInterface` to be used in the plotting process. The member variables of `NodeDataInterface` are:
 * `x_coordinates`: a list of the x-coordinates of the nodes,
 * `y_coordinates`: a list of the y-coordinates of the nodes,
+* `level_differences` a list of the water level differences between the delta peaks (nodes) and the level groups of the stations,
 * `text_data`: a list of data to create hover texts.
 
 The `AxisDataCalculator` calculates the data necessary to create the axes of the plot, then saves this data into an `AxisDataInterface` to be used in the plotting process. The member variables of `AxisDataInterface` are:
