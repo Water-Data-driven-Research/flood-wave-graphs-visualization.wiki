@@ -1,4 +1,4 @@
-![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/626163c2-4193-48e8-890a-03121d7e5d80)
+![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/fd021128-147d-43cc-b90f-2b63eeaa3c2a)
 
 # Description of classes
 
@@ -35,6 +35,8 @@ The `EdgeDataCalculator` calculates the data necessary to plot the edges of the 
 `FWGDataCreator` instantiates a `NodeDataCalculator`, and `AxisDataCalculator`, and an `EdgeDataCalculator` with its `GraphDataInterface`, and then saves the `NodeDataInterface`, the `AxisDataInterface`, and the `EdgeDataInterface` into member variables.
 
 `FWGPlotter` creates the plot of the flood wave graph using the member variables of a `FWGDataCreator`, then uses a method from the `GraphSaver` static class to save it as a static image.
+
+`FloodMapPlotter` is a wrapper class that adds a `get_flood_map_plot()` method to FWGPlotter, which adds extra red lines to the boundary stations of the flood map.
 
 `TimeSeriesDataPlotter` plots the received statistics, then uses a method from the `GraphSaver` static class to save it as a static image.
 
