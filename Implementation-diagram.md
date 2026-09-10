@@ -1,5 +1,4 @@
-![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/30a37de8-a114-4f10-8782-bce2520d3236)
-
+![Flood Wave Graph Visualization implementation diagram](https://github.com/user-attachments/assets/9c606958-0699-43f6-83eb-274849f714c8)
 # Description of classes
 
 ## Data preparation
@@ -34,11 +33,20 @@ The `EdgeDataCalculator` calculates the data necessary to plot the edges of the 
 
 `FWGDataCreator` instantiates a `NodeDataCalculator`, and `AxisDataCalculator`, and an `EdgeDataCalculator` with its `GraphDataInterface`, and then saves the `NodeDataInterface`, the `AxisDataInterface`, and the `EdgeDataInterface` into member variables.
 
-`FWGPlotter` creates the plot of the flood wave graph using the member variables of a `FWGDataCreator`, then uses a method from the `PlotSaver` static class to save it as a static image.
+`FWGPlotter` creates the plot of the flood wave graph using the member variables of a `FWGDataCreator`.
 
 `FloodMapPlotter` is a wrapper class that adds a `get_flood_map_plot()` method to FWGPlotter, which adds extra red lines to the boundary stations of the flood map.
 
-`TimeSeriesDataPlotter` plots the received statistics, then uses a method from the `PlotSaver` static class to save it as a static image.
+`TimeSeriesDataPlotter` plots the received statistics.
+
+`DeltaPeakDataHandler` preprocesses the received data (time series data on water levels, on delta peaks, the null point of the station), and saves it into a `DeltaPeakDataInterface` data class. The member variables of `DeltaPeakDataInterface` are the following:
+* `delta_peaks`: a pandas series of the delta peak water levels,
+* `data_points`: a pandas series of the water level data,
+* `delta`: an integer, the delta value we are currently using.
+
+`PlotSaver` is a static class that includes a method to save plots using the `write_image()` method in `plotly`.
+
+`DeltaPeakPlotter` plots the received time series data of water levels and delta peaks.
 
 ## Table creation
 
